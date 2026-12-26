@@ -21,7 +21,7 @@ O GFF (Gestor Financeiro Familiar) é um aplicativo de Android para organizar as
 ## Dados que o app guarda no celular
 
 - **Conta no app:** nome, login e uma versão embaralhada (hash) da senha e do código de recuperação. A senha e o código não são guardados.
-- **Dados financeiros que você registra:** contas, saldos, lançamentos, cartões (nome, bandeira, limite e os 4 últimos dígitos, nunca o número completo), faturas, metas e contas a pagar e a receber.
+- **Dados financeiros que você registra:** contas, saldos, lançamentos, cartões (nome, bandeira, limite e os 4 últimos dígitos, nunca o número completo), faturas, metas, contas a pagar e a receber e as observações que você escrever nelas.
 - **Família:** nome da família, participantes e quem fez cada alteração.
 - **Comprovantes:** as fotos e os PDFs que você anexar a um lançamento. As fotos são guardadas sem os dados escondidos da câmera, como o local. Ficam só neste celular e nos seus backups; não vão para os outros celulares da família.
 - **Lojas:** o CNPJ e o nome que você der às lojas dos cupons lidos.
