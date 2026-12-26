@@ -16,7 +16,7 @@ O GFF (Gestor Financeiro Familiar) é um aplicativo de Android para organizar as
 
 - Seus dados ficam no seu celular. O GFF não tem servidor próprio, e o responsável pelo app não recebe nem consegue ver seus dados.
 - O app não tem anúncios nem ferramentas de rastreamento ou estatística.
-- Os dados só saem do celular quando você pede: ao fazer backup, exportar, trocar dados com a família ou consultar um cupom fiscal.
+- Os dados só saem do celular quando você pede (ao fazer backup, exportar, trocar arquivos com a família ou consultar um cupom fiscal) ou, se você ligar a sincronização com a família, de forma automática pelo seu Google Drive.
 
 ## Dados que o app guarda no celular
 
@@ -39,9 +39,11 @@ Esses dados ficam na área privada do app, que o Android isola dos outros aplica
 
 Se você conectar sua conta Google, o app:
 
-- pede acesso **apenas aos arquivos que ele mesmo criar** no seu Drive, e não vê seus outros arquivos;
+- pede acesso **apenas aos arquivos que ele mesmo criar** no seu Drive e aos que você escolher na tela do Google, e não vê seus outros arquivos;
 - envia **backups criptografados** com a senha que você escolher;
 - envia **exportações** quando você pedir. Esses arquivos **não são criptografados**, para você poder abri-los em uma planilha;
+- **só se você ligar outro celular da família**, mantém no seu Drive um arquivo criptografado com os dados da família e o atualiza sozinho, ao abrir o app e depois de cada alteração. O app libera esse arquivo, só para leitura, para a conta Google da pessoa que você confirmar, e lê o arquivo dela;
+- guarda no celular o **endereço** de e-mail da sua conta Google e o das pessoas ligadas a você (por exemplo, nome@gmail.com). Cada um vê o endereço do outro, para saber com quem está compartilhando. O app não tem acesso às mensagens de ninguém;
 - guarda no celular a autorização de acesso, protegida pelo sistema de chaves do Android.
 
 O uso que o GFF faz das informações recebidas das APIs do Google segue a [Política de Dados do Usuário dos Serviços de API do Google](https://developers.google.com/terms/api-services-user-data-policy), inclusive os requisitos de Uso Limitado. Esses dados não são vendidos, não são usados para publicidade nem para treinar modelos de inteligência artificial, e não são lidos por pessoas.
@@ -56,6 +58,8 @@ Ao ler um cupom, o app abre a página da Secretaria da Fazenda (Sefaz) do estado
 
 Quem entra na família pelo seu convite passa a ter uma cópia dos dados financeiros da família no próprio celular. O arquivo trocado entre os celulares é criptografado, e a chave está no QR Code do convite: mostre-o só a quem deve ter acesso.
 
+Na sincronização pelo Google Drive, você pode parar de compartilhar em Perfil da Família, tocando no nome da pessoa e em "Parar de sincronizar".
+
 Quem já recebeu os dados continua com a cópia dele, mesmo que você apague a sua. Arquivos enviados por aplicativos de mensagem ou e-mail também seguem as regras desses serviços.
 
 O responsável pelo app não vende nem compartilha dados com terceiros.
@@ -65,7 +69,7 @@ O responsável pelo app não vende nem compartilha dados com terceiros.
 Os dados ficam no celular até você apagá-los. Lançamentos excluídos no app deixam de aparecer, mas continuam no histórico interno. Para apagar tudo:
 
 1. **No celular:** desinstale o app ou use "Limpar dados" nas configurações do Android.
-2. **No Google Drive:** apague as pastas "GFF Backups" e "GFF Exportações" e esvazie a lixeira.
+2. **No Google Drive:** apague as pastas "GFF Backups", "GFF Exportações" e "GFF Sincronização" e esvazie a lixeira.
 3. **Acesso ao Google:** toque em "Desconectar conta" no app ou remova o GFF em [myaccount.google.com/permissions](https://myaccount.google.com/permissions).
 
 Sem backup, os dados apagados não podem ser recuperados, nem pelo responsável pelo app.
