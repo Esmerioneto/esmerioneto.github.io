@@ -5,7 +5,7 @@ permalink: /privacidade
 
 # Política de Privacidade do GFF
 
-**Última atualização:** 26 de dezembro de 2026
+**Última atualização:** 28 de dezembro de 2026
 
 O GFF (Gestor Financeiro Familiar) é um aplicativo de Android para organizar as finanças da família. Esta política explica quais dados ele usa, onde ficam e como você os controla.
 
@@ -26,12 +26,12 @@ O GFF (Gestor Financeiro Familiar) é um aplicativo de Android para organizar as
 - **Comprovantes:** as fotos e os PDFs que você anexar a um lançamento. As fotos são guardadas sem os dados escondidos da câmera, como o local. Ficam só neste celular e nos seus backups; não vão para os outros celulares da família.
 - **Lojas:** o CNPJ e o nome que você der às lojas dos cupons lidos.
 
-Esses dados ficam na área privada do app, que o Android isola dos outros aplicativos. O banco de dados não tem uma criptografia adicional do próprio app. Mantenha o celular com bloqueio de tela.
+Esses dados ficam na área privada do app, que o Android isola dos outros aplicativos. O banco de dados também é criptografado, com uma chave criada neste celular e protegida pelo sistema de chaves do Android. Essa chave não vai para os backups nem para os outros celulares da família. Se o Android não conseguir criptografar os dados, o app avisa, continua funcionando e tenta de novo na próxima vez que abrir. Mantenha o celular com bloqueio de tela.
 
 ## Permissões
 
-- **Câmera:** para ler o QR Code de cupons fiscais e de convites da família. As imagens são analisadas no próprio celular e não são guardadas nem enviadas.
-- **Fotos e arquivos:** só o arquivo que você escolher, para ler um cupom, importar um extrato, restaurar um backup, anexar um comprovante ou receber dados da família.
+- **Câmera:** para ler o QR Code de cupons fiscais, de Pix e de convites da família e o código de barras de boletos. As imagens são analisadas no próprio celular e não são guardadas nem enviadas.
+- **Fotos e arquivos:** só o arquivo que você escolher, para ler um cupom, um Pix ou um boleto, importar um extrato, restaurar um backup, anexar um comprovante ou receber dados da família.
 - **Biometria:** opcional. A conferência é feita pelo Android; o app não recebe sua digital nem seu rosto.
 - **Notificações:** para avisar de contas a vencer. Os avisos são criados no próprio celular.
 - **Internet:** só para o Google Drive e para a consulta de cupons fiscais.
