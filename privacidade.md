@@ -5,7 +5,7 @@ permalink: /privacidade
 
 # Política de Privacidade do GFF
 
-**Última atualização:** 28 de dezembro de 2026
+**Última atualização:** 29 de dezembro de 2026
 
 O GFF (Gestor Financeiro Familiar) é um aplicativo de Android para organizar as finanças da família. Esta política explica quais dados ele usa, onde ficam e como você os controla.
 
@@ -43,7 +43,7 @@ Se você conectar sua conta Google, o app:
 - pede acesso **apenas aos arquivos que ele mesmo criar** no seu Drive e aos que você escolher na tela do Google, e não vê seus outros arquivos;
 - envia **backups criptografados** com a senha que você escolher;
 - envia **exportações** quando você pedir. Esses arquivos **não são criptografados**, para você poder abri-los em uma planilha;
-- **só se você ligar outro celular da família**, mantém no seu Drive um arquivo criptografado com os dados da família e o atualiza sozinho, ao abrir o app e depois de cada alteração. O app libera esse arquivo, só para leitura, para a conta Google da pessoa que você confirmar, e lê o arquivo dela;
+- **só se você convidar alguém pelo Google ou ligar outro celular da família**, mantém no seu Drive um arquivo criptografado com os dados da família e o atualiza sozinho, ao abrir o app e depois de cada alteração. O app libera esse arquivo, só para leitura, **a quem tiver o link dele** e para a conta Google das pessoas ligadas a você, e lê o arquivo delas. O link não aparece em buscas e só é passado nos QR Codes que você mostra. Quem tiver só o link consegue baixar o arquivo, mas não consegue ler os dados sem a chave da família;
 - guarda no celular o **endereço** de e-mail da sua conta Google e o das pessoas ligadas a você (por exemplo, nome@gmail.com). Cada um vê o endereço do outro, para saber com quem está compartilhando. O app não tem acesso às mensagens de ninguém;
 - guarda no celular a autorização de acesso, protegida pelo sistema de chaves do Android.
 
@@ -57,9 +57,9 @@ Ao ler um cupom, o app abre a página da Secretaria da Fazenda (Sefaz) do estado
 
 ## Compartilhamento com a família
 
-Quem entra na família pelo seu convite passa a ter uma cópia dos dados financeiros da família no próprio celular. O arquivo trocado entre os celulares é criptografado, e a chave está no QR Code do convite: mostre-o só a quem deve ter acesso.
+Quem entra na família pelo seu convite passa a ter uma cópia dos dados financeiros da família no próprio celular. O arquivo trocado entre os celulares é criptografado, e a chave está no QR Code do convite. No convite pelo Google, o mesmo código também leva o link do arquivo: **quem fotografar o convite consegue ver os dados da família**, mesmo depois de ele vencer no app. Mostre-o só pessoalmente e a quem deve ter acesso.
 
-Na sincronização pelo Google Drive, você pode parar de compartilhar em Perfil da Família, tocando no nome da pessoa e em "Parar de sincronizar". O administrador também pode remover a pessoa da família, o que troca a chave usada para proteger os dados novos.
+Na sincronização pelo Google Drive, você pode parar de compartilhar em Perfil da Família, tocando no nome da pessoa e em "Parar de sincronizar": o arquivo liberado por link é apagado, e outro, com outro link, passa a ser usado. O administrador também pode remover a pessoa da família, o que troca ainda a chave usada para proteger os dados novos. Desconectar a conta Google não apaga o arquivo do Drive: para isso, apague a pasta "GFF Sincronização".
 
 Quem já recebeu os dados continua com a cópia dele, mesmo que você apague a sua. Arquivos enviados por aplicativos de mensagem ou e-mail também seguem as regras desses serviços.
 
