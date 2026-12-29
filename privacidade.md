@@ -34,7 +34,8 @@ Esses dados ficam na área privada do app, que o Android isola dos outros aplica
 - **Fotos e arquivos:** só o arquivo que você escolher, para ler um cupom, um Pix ou um boleto, importar um extrato, restaurar um backup, anexar um comprovante ou receber dados da família.
 - **Biometria:** opcional. A conferência é feita pelo Android; o app não recebe sua digital nem seu rosto.
 - **Notificações:** para avisar de contas a vencer. Os avisos são criados no próprio celular.
-- **Internet:** só para o Google Drive e para a consulta de cupons fiscais.
+- **Internet:** só para o Google Drive, para a consulta de cupons fiscais e para procurar e baixar versões novas do app.
+- **Instalar apps:** só para instalar a versão nova do próprio GFF, quando você tocar em "Atualizar". O Android pede a sua confirmação.
 
 ## Google Drive (opcional)
 
@@ -54,6 +55,10 @@ Os arquivos no Drive também seguem a [Política de Privacidade do Google](https
 ## Cupons fiscais
 
 Ao ler um cupom, o app abre a página da Secretaria da Fazenda (Sefaz) do estado indicada no QR Code. A Sefaz recebe o código do cupom e os dados comuns de qualquer acesso à internet, como o endereço IP. Alguns estados ainda usam páginas sem conexão segura (http). O tratamento desses dados segue as regras de cada Sefaz.
+
+## Atualizações do app
+
+Ao ser aberto ou desbloqueado, no máximo a cada 6 horas, o app consulta uma página do GFF no GitHub para saber se há versão nova. O GitHub recebe os dados comuns de qualquer acesso à internet, como o endereço IP, e nenhum dado seu do app. A versão nova só é baixada se você tocar em "Atualizar". O tratamento desses dados segue a [Declaração de Privacidade do GitHub](https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Compartilhamento com a família
 
